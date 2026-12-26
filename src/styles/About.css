@@ -1,0 +1,130 @@
+.about {
+    width: 100%;
+    padding: 100px 0;
+    background-color: #171717;
+}
+
+.about-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-image {
+    width: 50%;
+    position: relative;
+}
+
+.about-image img {
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+}
+
+.about-experience {
+    position: absolute;
+    bottom: 25px;
+    right: -20px;
+
+    background-color: #ff6b00;
+    padding: 20px 30px;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.about-experience h2 {
+    font-size: 35px;
+    font-weight: 900;
+}
+
+.about-experience p {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.about-content {
+    width: 50%;
+}
+
+.about-heading {
+    color: #ff6b00;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.about-content h2 {
+    color: white;
+    font-size: 45px;
+    font-weight: 900;
+    line-height: 1.2;
+}
+
+.about-content h2 span {
+    color: #ff6b00;
+}
+
+.about-description {
+    color: #bbbbbb;
+    font-size: 14px;
+    line-height: 1.9;
+    margin-top: 20px;
+}
+
+.about-button {
+    display: inline-block;
+    margin-top: 30px;
+
+    background-color: #ff6b00;
+    color: white;
+
+    padding: 15px 30px;
+    font-size: 13px;
+    font-weight: bold;
+
+    transition: 0.3s;
+    border-radius: 25px;
+}
+
+.about-button:hover {
+    background-color: white;
+    color: black;
+}
+
+
+@media (max-width: 768px) {
+
+    .about {
+        padding: 70px 0;
+    }
+
+    .about-container {
+        flex-direction: column;
+        gap: 50px;
+    }
+
+    .about-image {
+        width: 100%;
+    }
+
+    .about-image img {
+        height: 350px;
+    }
+
+    .about-experience {
+        right: 10px;
+    }
+
+    .about-content {
+        width: 100%;
+    }
+
+    .about-content h2 {
+        font-size: 35px;
+    }
+}

@@ -1,0 +1,147 @@
+.hero {
+    width: 100%;
+    min-height: 650px;
+
+    background-image:
+        linear-gradient(
+            to right,
+            rgba(0, 0, 0, 0.95),
+            rgba(0, 0, 0, 0.4)
+        ),
+        url("https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+}
+
+
+.hero-content {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 60px 0;
+}
+
+
+.hero-welcome {
+    color: #ff6b00;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+
+.hero h1 {
+    color: white;
+    font-size: 80px;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.hero h1 span {
+    color: #ff6b00;
+}
+
+
+.hero-description {
+    color: #cccccc;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 500px;
+    margin-top: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.explore-btn {
+    background-color: #ff6b00;
+    color: white;
+    padding: 15px 25px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+    border-radius: 25px;
+}
+
+.explore-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+.call-btn {
+    border: 1px solid white;
+    color: white;
+    padding: 15px 25px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+    border-radius: 25px;
+}
+
+.call-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+.hero-rating {
+    margin-top: 35px;
+}
+
+.stars {
+    color: #ffb000;
+    font-size: 22px;
+    letter-spacing: 4px;
+}
+
+.hero-rating p:last-child {
+    color: #cccccc;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 600px;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .hero-description {
+        font-size: 13px;
+    }
+
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+
+    .explore-btn,
+    .call-btn {
+        padding: 13px 17px;
+        font-size: 11px;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .hero-welcome {
+        font-size: 11px;
+    }
+
+}
