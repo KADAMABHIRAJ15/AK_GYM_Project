@@ -29,6 +29,7 @@ function Navbar(){
                     <a href="#membership">Membership</a>
                     <a href="#gallery">Gallery</a>
                     <a href="#contact">Contact</a>
+                    <a href='#reviews'>Reviews</a>
                     <a href='#contact' className='nav-join'>
                         JOIN NOW
                     </a>

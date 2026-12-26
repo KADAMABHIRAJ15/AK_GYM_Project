@@ -1,0 +1,152 @@
+.membership {
+    width: 100%;
+    padding: 100px 0;
+    background-color: #171717;
+}
+
+.membership-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.membership-heading {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.membership-heading > p:first-child {
+    color: #ff6b00;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.membership-heading h2 {
+    color: white;
+    font-size: 42px;
+    font-weight: 900;
+    margin-top: 15px;
+}
+
+.membership-heading h2 span {
+    color: #ff6b00;
+}
+
+.membership-subtitle {
+    color: #aaaaaa;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.membership-cards {
+    display: flex;
+    gap: 25px;
+    align-items: stretch;
+}
+
+.membership-card {
+    width: 33.33%;
+    padding: 40px 30px;
+    background-color: #222222;
+    border: 1px solid #383838;
+    text-align: center;
+    position: relative;
+    transition: 0.3s;
+    border-radius: 15px;
+}
+
+.membership-card:hover {
+    transform: translateY(-8px);
+    border-color: #ff6b00;
+}
+
+.membership-card h3 {
+    color: white;
+    font-size: 20px;
+    letter-spacing: 2px;
+}
+
+.membership-card h2 {
+    color: #ff6b00;
+    font-size: 35px;
+    margin-top: 20px;
+}
+
+.plan-duration {
+    color: #aaaaaa;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.plan-features {
+    margin: 35px 0;
+    text-align: left;
+}
+
+.plan-features p {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #cccccc;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.plan-features svg {
+    color: #ff6b00;
+}
+
+.plan-button {
+    display: block;
+    padding: 14px;
+    background-color: #ff6b00;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+    border-radius: 25px;
+}
+
+.plan-button:hover {
+    background-color: white;
+    color: black;
+}
+
+.popular {
+    border: 2px solid #ff6b00;
+}
+
+.popular-label {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #ff6b00;
+    color: white;
+    padding: 7px 20px;
+    font-size: 11px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+@media (max-width: 850px) {
+    .membership-cards {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .membership-card {
+        width: calc(50% - 13px);
+    }
+}
+
+@media (max-width: 600px) {
+    .membership-heading h2 {
+        font-size: 30px;
+    }
+
+    .membership-card {
+        width: 100%;
+    }
+}
