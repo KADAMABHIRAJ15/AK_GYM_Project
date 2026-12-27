@@ -18,7 +18,7 @@ function Hero(){
                 <p className="hero-description">
                     Transform your body and strengthen your mind.
                     Start your fitness journey with AK Fitness Club
-                    in Dahiwadi.
+                    in Pune.
                 </p>
                 
                 <div className="hero-buttons">

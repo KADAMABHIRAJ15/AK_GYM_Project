@@ -32,7 +32,7 @@ function About(){
 
                     <p className="about-description">
                         Welcome to AK Fitness Club, your fitness destination
-                        in Dahiwadi. We believe that fitness is not just
+                        in Pune. We believe that fitness is not just
                         about building muscles, but also about developing
                         strength, confidence and a healthy lifestyle.
                     </p>

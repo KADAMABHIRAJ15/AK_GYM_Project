@@ -26,7 +26,7 @@ function Contact() {
                             <div>
                                 <h4>Our Location</h4>
                                 <p>
-                                    Satara Road, Dahiwadi,
+                                    Mumbai Road, Pune,
                                     Maharashtra 415508
                                 </p>
                             </div>
@@ -36,8 +36,8 @@ function Contact() {
                             <Phone size={25} />
                             <div>
                                 <h4>Phone Number</h4>
-                                <a href="tel:+917057701697">
-                                    070577 01697
+                                <a href="tel:+917705779769">
+                                    770577 97697
                                 </a>
                             </div>
                         </div>
@@ -89,7 +89,7 @@ function Contact() {
 
                 <div className="contact-map">
                     <iframe
-                        src="https://www.google.com/maps?q=VS%20Fitness%20Club%20Dahiwadi%20Maharashtra&output=embed"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d242147.47914652922!2d73.70980610149795!3d18.503834374177586!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2bf2e67461101%3A0x828d43bf9d9ee343!2sPune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1798352857985!5m2!1sen!2sin"
                         title="AK Fitness Club Location"
                         loading="lazy"
                         allowFullScreen

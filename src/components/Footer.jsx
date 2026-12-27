@@ -53,13 +53,13 @@ function Footer() {
 
                     <p>
                         <MapPin size={18} />
-                        <span>Satara Road, Dahiwadi, Maharashtra 415508</span>
+                        <span>Mumbai Road, Pune, Maharashtra 415508</span>
                     </p>
 
                     <p>
                         <Phone size={18} />
-                        <a href="tel:+917057701697">
-                            070577 01697
+                        <a href="tel:+917705779769">
+                            770577 97697
                         </a>
                     </p>
 
@@ -78,7 +78,7 @@ function Footer() {
                 </p>
 
                 <p>
-                    Designed with <span>♥</span> for Fitness.
+                    Designed with AK <span>♥</span> for Fitness.
                 </p>
             </div>
         </footer>
